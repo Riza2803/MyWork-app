@@ -8,11 +8,25 @@
   Aplikasi manajemen tugas harian, kalender jadwal bulanan, analitik beban kerja mingguan, pengingat lokal interaktif, serta widget layar utama Android berbasis React Native (Expo) dan SQLite offline.
 </p>
 
+<p align="center">
+  <a href="https://github.com/Riza2803/MyWork-app/releases/latest">
+    <img src="https://img.shields.io/badge/Unduh_APK_Android-GitHub_Releases-282828?style=for-the-badge&logo=android&logoColor=CAD77F" alt="Unduh APK Android di GitHub Releases" />
+  </a>
+</p>
+
 ## Tangkapan layar aplikasi
 
 | Ringkasan (`Overview`) | Daftar tugas (`Tasks`) | Jadwal (`Schedule`) | Pengaturan (`Settings`) |
 | :---: | :---: | :---: | :---: |
 | <img src="./docs/screenshots/01-overview.png" width="210" alt="Layar Ringkasan MyWork" /> | <img src="./docs/screenshots/02-tasks.png" width="210" alt="Layar Daftar Tugas MyWork" /> | <img src="./docs/screenshots/03-schedule.png" width="210" alt="Layar Kalender Jadwal MyWork" /> | <img src="./docs/screenshots/04-settings.png" width="210" alt="Layar Pengaturan Pengingat MyWork" /> |
+
+## Unduh aplikasi (Android)
+
+Berkas instalasi `.apk` siap pasang untuk perangkat Android tersedia langsung melalui halaman [GitHub Releases](https://github.com/Riza2803/MyWork-app/releases/latest):
+
+1. Buka halaman [Releases terbaru MyWork](https://github.com/Riza2803/MyWork-app/releases/latest).
+2. Unduh berkas `.apk` pada bagian **Assets**.
+3. Buka berkas tersebut di ponsel Android Anda untuk memasang aplikasi beserta widget layar utama (`4x2` dan `2x2`).
 
 ## Fitur utama
 
@@ -88,6 +102,5 @@ eas login
 npm run build:apk
 ```
 
-Unduhan rilis uji `.apk` terbaru juga tersedia melalui halaman proyek EAS:
-https://expo.dev/accounts/riza2803/projects/mywork/builds/5392a186-5a79-4a9f-bcba-9026f21a770a
+Untuk pengguna yang hanya ingin memasang aplikasi tanpa melakukan kompilasi sendiri, silakan unduh paket `.apk` yang sudah jadi melalui halaman [GitHub Releases](https://github.com/Riza2803/MyWork-app/releases).
 
